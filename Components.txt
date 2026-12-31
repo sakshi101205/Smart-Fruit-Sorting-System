@@ -1,0 +1,12 @@
+Components Used:
+
+1. ESP32 Development Board
+2. TCS3200 Color Sensor
+3. IR Sensor
+4. Servo Motor (SG90/MG90S)
+5. 16x2 I2C LCD Display
+6. Conveyor Belt System
+7. Breadboard
+8. Jumper Wires
+9. USB Cable
+10. 5V Power Supply
